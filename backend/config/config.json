@@ -1,0 +1,9 @@
+{
+  "development": {
+    "username": "root",
+    "password": "676869#mysql",
+    "database": "Library_System",
+    "host": "localhost",
+    "dialect": "mysql"
+  }
+}

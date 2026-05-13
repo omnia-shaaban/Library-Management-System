@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+npm-debug.log*
+
+# Environment variables
+.env
+backend/.env
+*.env
+!.env.example
+
+# Database
+*.sql
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tempCodeRunnerFile
+backend/tempCodeRunnerFile
+*tempCodeRunnerFile*
+
+# Build
+dist/
+build/
